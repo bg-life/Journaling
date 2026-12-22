@@ -1,0 +1,24 @@
+# Personal journal entries: keep private, never commit
+entries/
+*.local.*
+
+# Secrets and environment
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
