@@ -10,7 +10,7 @@ Companion repository: [bg-life/Year-In-A-Story](https://github.com/bg-life/Year-
 
 ## How it works
 
-1. Keep a bank of journaling questions (see [`prompts/questions.md`](prompts/questions.md)).
+1. Keep a bank of journaling questions (see [`prompts/questions.md`](prompts/questions.md)). The shared bank currently has 45 questions: the original 20 starter prompts, plus 25 wife and marriage questions from Brian Grasso's December 22, 2026 "Journal Questions" email.
 2. Each morning, at a time you choose (for example 6:30 AM local time), receive **one question that has not been asked yet**.
 3. Answer in your own words, typed or spoken.
 4. Save the question, the date, and your answer together, for example in a spreadsheet with the columns `Question`, `Date`, `Answer`.
